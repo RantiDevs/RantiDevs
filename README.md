@@ -19,6 +19,7 @@ I build web apps and automation tools, from property management dashboards to an
 | [Atelier Sève](https://github.com/RantiDevs/Atelier-Seve) | Beauty studio concept with 3D visuals and a booking assistant | React, three.js, Express |
 | [Luxe Dubai](https://github.com/RantiDevs/Luxe-Dubai) | Luxury real estate website with animated transitions | React, TypeScript, GSAP |
 | [Social Suite Pro](https://github.com/RantiDevs/SocialSuite_demo) | Frontend demo of a social media platform | React, TypeScript, Vite |
+| [tidyfiles](https://github.com/RantiDevs/tidyfiles) | Command-line file sorter with preview, undo and tests | Python |
 
 ## Currently building
 
