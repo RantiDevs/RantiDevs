@@ -1,8 +1,8 @@
-# Hi, I'm RantiDevs 👋
+# Hi, I'm RantiDevs 
 
 I build web apps and automation tools, from property management dashboards to animated marketing sites and Python bots.
 
-🌐 [rantidevs.vercel.app](https://rantidevs.vercel.app)
+🌐 [rantidevs.org](https://rantidevs.org)
 
 ## What I work with
 
